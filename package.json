@@ -1,0 +1,15 @@
+{
+  "name": "@gonzih/skills-copywriting",
+  "version": "1.0.0",
+  "description": "Copywriting skills for Claude Code",
+  "main": "install.js",
+  "scripts": {
+    "postinstall": "node install.js"
+  },
+  "keywords": ["claude", "claude-code", "skills", "copywriting", "ai"],
+  "author": "gonzih",
+  "license": "MIT",
+  "bin": {
+    "skills-copywriting": "install.js"
+  }
+}
